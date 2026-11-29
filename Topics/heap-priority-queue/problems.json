@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-11-17T20:15:36.552Z",
+  "updatedAt": "2026-11-29T12:23:35.522Z",
   "problems": [
     {
       "frontendId": "347",
@@ -64,6 +64,26 @@
           "path": "2974-minimum-number-game/2974-minimum-number-game.cpp",
           "sha": "595fd49ed9deee083e3b30d9f26c7694249066b4",
           "lastSyncedAt": "2026-11-17T20:15:36.552Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3947",
+      "title": "Maximum Number of Items From Sale II",
+      "slug": "maximum-number-of-items-from-sale-ii",
+      "problemName": "3947-maximum-number-of-items-from-sale-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/",
+      "folderPath": "3947-maximum-number-of-items-from-sale-ii/",
+      "readmePath": "3947-maximum-number-of-items-from-sale-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3947-maximum-number-of-items-from-sale-ii.cpp",
+          "path": "3947-maximum-number-of-items-from-sale-ii/3947-maximum-number-of-items-from-sale-ii.cpp",
+          "sha": "14f8e2309e37690785640bec10a88b722b2dcb9d",
+          "lastSyncedAt": "2026-11-29T12:23:35.522Z"
         }
       ]
     },
