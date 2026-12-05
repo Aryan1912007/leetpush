@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-25T17:05:23.377Z",
+  "updatedAt": "2026-12-05T16:17:14.621Z",
   "problems": [
     {
       "frontendId": "13",
@@ -644,6 +644,26 @@
           "path": "3498-reverse-degree-of-a-string/3498-reverse-degree-of-a-string.cpp",
           "sha": "c9e18d9b82a7f396bd8eac169f846981b30d991e",
           "lastSyncedAt": "2026-11-06T19:10:05.775Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3561",
+      "title": "Resulting String After Adjacent Removals",
+      "slug": "resulting-string-after-adjacent-removals",
+      "problemName": "3561-resulting-string-after-adjacent-removals",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/resulting-string-after-adjacent-removals/",
+      "folderPath": "3561-resulting-string-after-adjacent-removals/",
+      "readmePath": "3561-resulting-string-after-adjacent-removals/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3561-resulting-string-after-adjacent-removals.cpp",
+          "path": "3561-resulting-string-after-adjacent-removals/3561-resulting-string-after-adjacent-removals.cpp",
+          "sha": "f7b51e4909032f66f0d21e76d916714fe555f4ea",
+          "lastSyncedAt": "2026-12-05T16:17:14.621Z"
         }
       ]
     },
