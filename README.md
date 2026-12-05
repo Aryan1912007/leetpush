@@ -6,18 +6,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 135 | 97 | 35 | 3 |
+| 137 | 97 | 37 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 16 days | 64 |
+| 1 days | 16 days | 66 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-04 | 1 |
-| 2026-11-08 | 1 |
 | 2026-11-09 | 4 |
 | 2026-11-11 | 1 |
 | 2026-11-12 | 1 |
@@ -30,19 +28,21 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | 2026-11-23 | 1 |
 | 2026-11-25 | 1 |
 | 2026-11-26 | 1 |
+| 2026-11-29 | 1 |
+| 2026-12-05 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 61 | 45% |
-| Math | 48 | 36% |
-| String | 34 | 25% |
-| Hash Table | 17 | 13% |
-| Simulation | 15 | 11% |
+| Array | 62 | 45% |
+| Math | 48 | 35% |
+| String | 35 | 26% |
+| Hash Table | 17 | 12% |
+| Simulation | 16 | 12% |
 | Two Pointers | 14 | 10% |
-| Sorting | 12 | 9% |
-| Stack | 10 | 7% |
+| Sorting | 13 | 9% |
+| Stack | 11 | 8% |
 | Bit Manipulation | 9 | 7% |
 | Recursion | 8 | 6% |
 
@@ -51,7 +51,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 67 |
+| [Array](Topics/array/) | 68 |
 | [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 8 |
@@ -76,10 +76,10 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Game Theory](Topics/game-theory/) | 1 |
 | [Geometry](Topics/geometry/) | 2 |
 | [Graph](Topics/graph/) | 0 |
-| [Greedy](Topics/greedy/) | 5 |
+| [Greedy](Topics/greedy/) | 6 |
 | [Hash Table](Topics/hash-table/) | 17 |
 | [Heap](Topics/heap/) | 0 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 4 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 5 |
 | [impartial-game](Topics/impartial-game/) | 0 |
 | [Interactive](Topics/interactive/) | 2 |
 | [Linked List](Topics/linked-list/) | 6 |
@@ -95,11 +95,11 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 1 |
 | [Recursion](Topics/recursion/) | 8 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
-| [Simulation](Topics/simulation/) | 16 |
+| [Simulation](Topics/simulation/) | 17 |
 | [Sliding Window](Topics/sliding-window/) | 2 |
-| [Sorting](Topics/sorting/) | 14 |
-| [Stack](Topics/stack/) | 12 |
-| [String](Topics/string/) | 35 |
+| [Sorting](Topics/sorting/) | 15 |
+| [Stack](Topics/stack/) | 13 |
+| [String](Topics/string/) | 36 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Tree](Topics/tree/) | 5 |
 | [Trie](Topics/trie/) | 1 |
